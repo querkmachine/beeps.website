@@ -1,7 +1,7 @@
 ---
 layout: generic.njk
 title: Every HTML element
-updated: 2026-10-12
+updated: 2026-12-07
 metadata:
   description: A guide to every element that's ever existed in HTML and how to use it.
 cssComponents:

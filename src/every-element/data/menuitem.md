@@ -1,10 +1,12 @@
 ---
 tag: menuitem
 name: Menu Item
-category: Lists
+category: Scripting
 obsolete: true
 ---
 
-Used with {{ eeTag("menu") }}, created a list item that executed a command when interacted with. Had the ability to emulate the functionality of {{ eeTag("button") }}, and radio and checkbox {{ eeTag("input") }}s.
+Represented an option in the context menu, usually shown when something was right-clicked, that executed a command when interacted with. It had the ability to emulate the functionality of {{ eeTag("button") }}, and radio and checkbox {{ eeTag("input") }}s.
 
-Was not widely implemented by browsers.
+It could also be used with {{ eeTag("menu") }} for rendering menus within a webpage. This was tried (and abandoned) again with the {{ eeTag("command") }} element.
+
+Firefox was the only browser to implement any of its features, and it only supported the context menu functionality.
