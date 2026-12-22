@@ -10,7 +10,7 @@ metadata:
 
 **Jag heter beeps. Ett internet djur lagar webbplatar och skriva.**
 
-Jag bor i Bristol, Storbritannien, och jobber webbutvecklare för "Government Digital Service" av "GOV.UK Design System". Jag arbete med webbtillgänglighet, designsystem och den semantiska webben.
+Jag bor i Manchester, Storbritannien, och jobber webbutvecklare för "Government Digital Service" av "GOV.UK Design System". Jag arbete med webbtillgänglighet, designsystem och den semantiska webben.
 
 Jag är ett könsneutral, asexuell, djur på ett internet. Jag använder pronomen den/dess.
 
