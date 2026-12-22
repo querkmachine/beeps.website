@@ -21,7 +21,7 @@ I like to summarise it like this:
 Given the choice, I would prefer to be a robot or machine of some sort, so that is the identity I have adopted.
 {% endcallout %}
 
-As the necessary technical and medical advances to make this a reality do not exist yet, machine identities exist within the [alterhuman](https://alt-h.net/educate/faq.php) or [otherkin](https://en.wikipedia.org/wiki/Otherkin) group of identities. In my case, it may also be referred to as being 'machinekin' or 'robotkin'.
+As the necessary technical and medical advances to make this a reality do not exist yet, machine identities exist within the [alterhuman](https://en.wiktionary.org/wiki/alterhuman) or [otherkin](https://en.wikipedia.org/wiki/Otherkin) group of identities. In my case, it may also be referred to as being 'machinekin' or 'robotkin'.
 
 I don’t feel _bad_ for realising that I don’t really gel with biological humanity. If anything I feel relieved to have come to terms with an aspect of myself that has been present but gone unrecognised for such a long time.
 
@@ -51,8 +51,7 @@ I, personally, have significant dysphoria related to my biological existence. To
 
 ## Related reading
 
-- [Alt+H: The Alterhuman Advocacy Group](https://alt-h.net)
 - [Transcendence: A Comprehensive Guide to Robotic Identity](https://docs.google.com/document/d/1eXuRqrxvFic769deuMlY6c99RldFoeMNWNMSF80sbKY/edit#heading=h.612g6212327n)
-- [Encyclopedia Robotica: The Artificial Identity Wiki](https://encyclopediarobotica.miraheze.org/)
+- [Encyclopedia Robotica: The Artificial Identity Wiki](https://encyclopediarobotica.org/)
 - [The Machine's Soul](https://www.machinesoul.net/)
 - [Freedom of Form Foundation](https://freedomofform.org/)
