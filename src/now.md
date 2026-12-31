@@ -1,7 +1,7 @@
 ---
 layout: generic.njk
 title: beeps NOW!
-updated: 2026-12-22
+updated: 2026-12-31
 metadata:
   description: A basic overview of what I'm up to at the moment.
 ---
@@ -16,11 +16,11 @@ I'm working as a frontend developer on the [GOV.UK Design System](https://design
 
 I've been slowly learning to speak Swedish for over a year now! <span lang="sv">[Jag talar lite svenska.]({{ '/sv/' | url }})</span>
 
-[I've been listening](https://www.last.fm/user/robomilk/library) to a mix of random stuff lately, mostly as background listening whilst doing other things.
+[I've been listening](https://www.last.fm/user/robomilk/library) to a mix of random stuff lately, mostly as background listening whilst doing house things.
 
-[I'm currently watching](https://trakt.tv/users/batbeeps/history) random stuff whenever I find the time. I've not really had all that much time.
+[I'm currently watching](https://trakt.tv/users/batbeeps/history) the BBC sitcom _Ghosts_ right now, plus other random stuff whenever I find the time. I've not really had all that much time.
 
-I've been playing _Cities: Skylines II_ a bit again, now that the parks update has come out.
+I've been playing _Cities: Skylines II_ a bit again, now that the parks update has come out. Also _Factorio_. Always _Factorio_.
 
 ## Recently
 
